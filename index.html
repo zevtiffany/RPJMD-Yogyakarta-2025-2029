@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RPJMD Kota Yogyakarta 2025–2029 | Analisis Perencanaan Pembangunan Daerah</title>
+    <meta name="description"
+        content="Analisis lengkap RPJMD Kota Yogyakarta 2025-2029 mencakup Isu Strategis, Permasalahan Daerah, Visi-Misi, Tujuan-Sasaran, Program Kegiatan, dan Proporsi Anggaran." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Leaflet.js -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</head>
+
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <div class="nav-logo">🏛️</div>
+                <div>
+                    <div class="nav-title">RPJMD</div>
+                    <div class="nav-subtitle">Kota Yogyakarta 2025–2029</div>
+                </div>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#hero" class="nav-link" onclick="closeMenu()">Beranda</a></li>
+                <li><a href="#isu" class="nav-link" onclick="closeMenu()">Isu Strategis</a></li>
+                <li><a href="#permasalahan" class="nav-link" onclick="closeMenu()">Permasalahan</a></li>
+                <li><a href="#visi-misi" class="nav-link" onclick="closeMenu()">Visi & Misi</a></li>
+                <li><a href="#toc" class="nav-link" onclick="closeMenu()">Theory of Change</a></li>
+                <li><a href="#program" class="nav-link" onclick="closeMenu()">Program</a></li>
+                <li><a href="#anggaran" class="nav-link" onclick="closeMenu()">Anggaran</a></li>
+            </ul>
+        </div>
+    </nav>
+    <!-- ===== SEARCH BAR ===== -->
+    <div class="search-container" id="search-bar">
+        <div class="container">
+            <div class="search-wrapper">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" id="searchInput"
+                    placeholder="Cari program, isu strategis, atau kata kunci (contoh: stunting, pendidikan)...">
+            </div>
+            <div id="searchResults" class="search-results-container" style="display:none;">
+                <!-- Hasil pencarian akan muncul di sini -->
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-particles" id="particles"></div>
+        <div class="hero-content">
+            <div class="hero-badge">📋 Analisis Perencanaan Pembangunan Daerah</div>
+            <h1 class="hero-title">RPJMD<br /><span class="hero-accent">Kota Yogyakarta</span></h1>
+            <p class="hero-year">2025 — 2029</p>
+            <p class="hero-desc">Rencana Pembangunan Jangka Menengah Daerah Kota Yogyakarta sebagai dokumen perencanaan
+                pembangunan lima tahun yang memuat visi, misi, tujuan, sasaran, strategi, arah kebijakan, dan program
+                pembangunan daerah.</p>
+            <div class="hero-stats">
+                <div class="stat-card">
+                    <div class="stat-num">5</div>
+                    <div class="stat-label">Misi Utama</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-num">3</div>
+                    <div class="stat-label">Tujuan Strategis</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-num">7</div>
+                    <div class="stat-label">Sasaran Daerah</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-num">4</div>
+                    <div class="stat-label">Isu Strategis</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-num">89.1</div>
+                    <div class="stat-label">IPM 2025</div>
+                </div>
+            </div>
+            <a href="#isu" class="btn-primary">Mulai Eksplorasi ↓</a>
+        </div>
+        <div class="hero-scroll">
+            <div class="scroll-indicator">
+                <div class="scroll-dot"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ISU STRATEGIS ===== -->
+    <section class="section" id="isu">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">BAB II</div>
+                <h2 class="section-title">Isu Strategis</h2>
+                <p class="section-desc">Enam isu strategis utama yang menjadi fokus pembangunan Kota Yogyakarta periode
+                    2025–2029 berdasarkan analisis kondisi dan permasalahan daerah.</p>
+            </div>
+            <div class="isu-grid" id="isu-container">
+                <!-- Data dirender lewat script JS -->
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ===== PETA SEBARAN ISU ===== -->
+    <section class="section" id="peta" style="background: #f8fafc;">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">SPASIAL</div>
+                <h2 class="section-title">Peta Persebaran Isu Daerah</h2>
+                <p class="section-desc">Peta interaktif 14 Kemantren di Kota Yogyakarta untuk visualisasi wilayah.</p>
+            </div>
+            <div id="map-container"
+                style="width: 100%; height: 500px; border-radius: 12px; border: 2px solid #e2e8f0; z-index: 1;"></div>
+        </div>
+    </section>
+
+    <!-- ===== PERMASALAHAN DAERAH ===== -->
+    <section class="section section-alt" id="permasalahan">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">BAB II</div>
+                <h2 class="section-title">Permasalahan Daerah</h2>
+                <p class="section-desc">Identifikasi permasalahan utama yang dihadapi Kota Yogyakarta berdasarkan data
+                    dan analisis kondisi aktual daerah.</p>
+            </div>
+            <div class="problems-container" id="problems-container">
+                <!-- Data dirender lewat script JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== VISI MISI ===== -->
+    <section class="section visi-section" id="visi-misi">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">BAB III</div>
+                <h2 class="section-title">Visi & Misi</h2>
+                <p class="section-desc">Arah pembangunan Kota Yogyakarta 2025–2029 dipimpin oleh Walikota dan Wakil
+                    Walikota terpilih.</p>
+            </div>
+            <div class="visi-box">
+                <div class="visi-label">VISI</div>
+                <h2 class="visi-text">"Yogyakarta Kota Unggul, Maju, Berkelanjutan dengan Berlandaskan Budaya dan
+                    Nilai-Nilai Keistimewaan"</h2>
+                <div class="visi-pillars">
+                    <span class="pillar">🏆 Unggul</span>
+                    <span class="pillar">🚀 Maju</span>
+                    <span class="pillar">♻️ Berkelanjutan</span>
+                    <span class="pillar">🎭 Berbudaya</span>
+                    <span class="pillar">⭐ Keistimewaan</span>
+                </div>
+            </div>
+            <div class="misi-grid">
+                <div class="misi-card">
+                    <div class="misi-num">M1</div>
+                    <div class="misi-content">
+                        <h4>Pembangunan Manusia Berkualitas</h4>
+                        <p>Mewujudkan pembangunan manusia yang produktif, berkualitas, dan berkepribadian melalui
+                            peningkatan kualitas pendidikan dan akses kesehatan. Program andalan: "Satu Keluarga Miskin
+                            Satu Sarjana".</p>
+                    </div>
+                </div>
+                <div class="misi-card">
+                    <div class="misi-num">M2</div>
+                    <div class="misi-content">
+                        <h4>Infrastruktur & Lingkungan Lestari</h4>
+                        <p>Mewujudkan infrastruktur perkotaan yang berkualitas dan lingkungan hidup yang lestari melalui
+                            penataan ruang, pengelolaan sampah, dan peningkatan kualitas air.</p>
+                    </div>
+                </div>
+                <div class="misi-card">
+                    <div class="misi-num">M3</div>
+                    <div class="misi-content">
+                        <h4>Kemandirian Ekonomi & Keadilan Sosial</h4>
+                        <p>Mewujudkan kemandirian ekonomi dan keadilan sosial melalui pembangunan inklusif, kreatif, dan
+                            berbudaya berbasis potensi sumber daya lokal serta pemberdayaan UMKM.</p>
+                    </div>
+                </div>
+                <div class="misi-card">
+                    <div class="misi-num">M4</div>
+                    <div class="misi-content">
+                        <h4>Tata Pemerintahan Bersih & Berkeadaban</h4>
+                        <p>Mewujudkan tata pemerintahan daerah dan tatanan sosial yang bebas dari korupsi dan
+                            berkeadaban, setia pada Pancasila dan UUD 1945 serta Reformasi Birokrasi.</p>
+                    </div>
+                </div>
+                <div class="misi-card">
+                    <div class="misi-num">M5</div>
+                    <div class="misi-content">
+                        <h4>Tujuan Keistimewaan DIY</h4>
+                        <p>Memperkokoh perjuangan untuk mencapai tujuan Keistimewaan DIY dengan menguatkan nilai-nilai
+                            budaya, seni tradisi, dan kearifan lokal Yogyakarta.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <!-- ===== INDIKATOR KINERJA MAKRO ===== -->
+    <section class="section" id="makro">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">BAB IV</div>
+                <h2 class="section-title">Indikator Kinerja Makro</h2>
+                <p class="section-desc">Proyeksi target pencapaian kinerja makro pembangunan daerah Kota Yogyakarta pada akhir periode RPJMD (2029).</p>
+            </div>
+            
+            <div id="makro-container" class="makro-grid">
+                <!-- Data Makro Injeksi JS -->
+            </div>
+        </div>
+    </section>
+
+<!-- ===== SASARAN STRATEGIS ===== -->
+    <section class="section section-alt" id="sasaran">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">BAB III</div>
+                <h2 class="section-title">Tujuan &amp; Sasaran Strategis</h2>
+                <p class="section-desc">7 Sasaran daerah yang diturunkan dari 3 Tujuan Strategis RPJMD Kota Yogyakarta
+                    2025&ndash;2029</p>
+            </div>
+
+            <!-- TUJUAN 1 -->
+            <div class="sasaran-tujuan-group">
+                <div class="sasaran-tujuan-header sth-t1">
+                    <div class="sasaran-tujuan-meta">
+                        <span class="sasaran-tujuan-badge">Tujuan 1 (T1)</span>
+                        <span class="sasaran-misi-tag">Misi 1 &amp; 2</span>
+                    </div>
+                    <h3>Meningkatnya Kualitas Sumber Daya Manusia, Ekonomi Inklusif, dan Ketahanan Sosial Masyarakat
+                    </h3>
+                    <div class="sasaran-tujuan-ind">Indikator: IPM, Angka Kemiskinan, Gini Ratio, Prevalensi Stunting
+                    </div>
+                </div>
+                <div class="sasaran-cards-row">
+                    <div class="sasaran-card-new snc-s1">
+                        <div class="snc-badge">S1</div>
+                        <div class="snc-body">
+                            <h4>Meningkatnya Kualitas Pendidikan</h4>
+                            <ul class="snc-list">
+                                <li><b>Indikator:</b> % satuan pendidikan mencapai SKM literasi &amp; numerasi</li>
+                                <li><b>Target 2029:</b> 100% sekolah capai SKM</li>
+                                <li><b>Program:</b> Peningkatan mutu guru, kurikulum merdeka, sarana-prasarana
+                                    pendidikan</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="sasaran-card-new snc-s2">
+                        <div class="snc-badge">S2</div>
+                        <div class="snc-body">
+                            <h4>Meningkatnya Derajat Kesehatan Masyarakat</h4>
+                            <ul class="snc-list">
+                                <li><b>Indikator:</b> Stunting, AKI, AKB, Angka Kesakitan</li>
+                                <li><b>Target 2029:</b> Stunting &lt;5%, eliminasi TB terkendali</li>
+                                <li><b>Program:</b> GERMAS, JKN, Posyandu, penguatan Puskesmas &amp; RSUD</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TUJUAN 2 -->
+            <div class="sasaran-tujuan-group">
+                <div class="sasaran-tujuan-header sth-t2">
+                    <div class="sasaran-tujuan-meta">
+                        <span class="sasaran-tujuan-badge">Tujuan 2 (T2)</span>
+                        <span class="sasaran-misi-tag">Misi 3 &amp; 4</span>
+                    </div>
+                    <h3>Meningkatnya Kesejahteraan Masyarakat yang Merata dan Berkeadilan</h3>
+                    <div class="sasaran-tujuan-ind">Indikator: IPM, Tingkat Kemiskinan, Gini Ratio, PDRB per Kapita,
+                        IKLH</div>
+                </div>
+                <div class="sasaran-cards-row sasaran-cards-4col">
+                    <div class="sasaran-card-new snc-s3">
+                        <div class="snc-badge">S3</div>
+                        <div class="snc-body">
+                            <h4>Meningkatnya Ekonomi Lokal</h4>
+                            <ul class="snc-list">
+                                <li><b>Fokus:</b> Pariwisata, Ekonomi Kreatif, UMKM</li>
+                                <li><b>Target 2029:</b> Pertumbuhan ekonomi &gt;6%, di atas rata-rata DIY</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="sasaran-card-new snc-s4">
+                        <div class="snc-badge">S4</div>
+                        <div class="snc-body">
+                            <h4>Meningkatnya Keberdayaan Masyarakat</h4>
+                            <ul class="snc-list">
+                                <li><b>Fokus:</b> Pemberdayaan kelurahan, PKK, lembaga sosial</li>
+                                <li><b>Target 2029:</b> Indeks Keberdayaan Masyarakat meningkat</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="sasaran-card-new snc-s5">
+                        <div class="snc-badge">S5</div>
+                        <div class="snc-body">
+                            <h4>Infrastruktur &amp; Lingkungan Berkualitas</h4>
+                            <ul class="snc-list">
+                                <li><b>Fokus:</b> IKA, IKLH, konektivitas jalan, RTH, drainase</li>
+                                <li><b>Target 2029:</b> IKLH meningkat positif setiap tahun</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="sasaran-card-new snc-s6">
+                        <div class="snc-badge">S6</div>
+                        <div class="snc-body">
+                            <h4>Tatanan Sosial yang Stabil</h4>
+                            <ul class="snc-list">
+                                <li><b>Fokus:</b> Keharmonisan, mitigasi konflik, perlindungan warga</li>
+                                <li><b>Target 2029:</b> Tidak ada konflik sosial horizontal signifikan</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TUJUAN 3 -->
+            <div class="sasaran-tujuan-group">
+                <div class="sasaran-tujuan-header sth-t3">
+                    <div class="sasaran-tujuan-meta">
+                        <span class="sasaran-tujuan-badge">Tujuan 3 (T3)</span>
+                        <span class="sasaran-misi-tag">Misi 4 &amp; 5</span>
+                    </div>
+                    <h3>Terwujudnya Tata Pemerintahan yang Bebas Korupsi, Berkeadilan, dan Selaras Keistimewaan DIY</h3>
+                    <div class="sasaran-tujuan-ind">Indikator: Indeks Reformasi Birokrasi, Nilai SAKIP, Opini BPK, IKM
+                    </div>
+                </div>
+                <div class="sasaran-cards-row sasaran-row-mixed">
+                    <div class="sasaran-card-new snc-s7">
+                        <div class="snc-badge">S7</div>
+                        <div class="snc-body">
+                            <h4>Meningkatnya Kapasitas Tata Kelola Pemerintahan</h4>
+                            <ul class="snc-list">
+                                <li><b>Indikator:</b> Indeks Reformasi Birokrasi, Nilai SAKIP, Opini BPK</li>
+                                <li><b>Target 2029:</b> Nilai Reformasi Birokrasi kategori &ldquo;Memuaskan&rdquo;</li>
+                                <li><b>Keistimewaan:</b> Integrasi budaya Mataram dalam tata kelola pemerintahan</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="sasaran-summary-box">
+                        <div class="ssb-title">&#127919; Ringkasan 7 Sasaran</div>
+                        <div class="ssb-grid">
+                            <div class="ssb-item snc-s1"><span class="ssb-code">S1</span> Kualitas Pendidikan</div>
+                            <div class="ssb-item snc-s2"><span class="ssb-code">S2</span> Derajat Kesehatan</div>
+                            <div class="ssb-item snc-s3"><span class="ssb-code">S3</span> Ekonomi Lokal</div>
+                            <div class="ssb-item snc-s4"><span class="ssb-code">S4</span> Keberdayaan Masy.</div>
+                            <div class="ssb-item snc-s5"><span class="ssb-code">S5</span> Infrastruktur &amp; LH</div>
+                            <div class="ssb-item snc-s6"><span class="ssb-code">S6</span> Tatanan Sosial</div>
+                            <div class="ssb-item snc-s7"><span class="ssb-code">S7</span> Tata Kelola</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+
+    <!-- ===== THEORY OF CHANGE ===== -->
+    <section class="section section-alt" id="toc">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">BAB III — IV</div>
+                <h2 class="section-title">Theory of Change (ToC)</h2>
+                <p class="section-desc">Kerangka logis yang menunjukkan hubungan sebab-akibat antar elemen perencanaan:
+                    dari Tujuan → Sasaran → Program → Output → Outcome → Impact (Visi).</p>
+            </div>
+
+            <!-- TOC PER MISI / TUJUAN -->
+            <div class="toc-wrapper">
+                <div class="toc-tabs">
+                    <button class="toc-tab active" onclick="showToc('t1')">Tujuan 1</button>
+                    <button class="toc-tab" onclick="showToc('t2')">Tujuan 2</button>
+                    <button class="toc-tab" onclick="showToc('t3')">Tujuan 3</button>
+                </div>
+
+                <!-- TUJUAN 1 -->
+                <div class="toc-panel active" id="toc-t1">
+                    <div class="toc-header-card t1">
+                        <div class="toc-misi-badges">
+                            <span>Misi 1</span><span>Misi 2</span>
+                        </div>
+                        <h3>T1: Terwujudnya Manusia Kota Yogyakarta yang Berkualitas Unggul dan Berkepribadian</h3>
+                        <p>Indikator: Indeks Pembangunan Manusia (IPM) Kota Yogyakarta di atas rata-rata nasional dan
+                            DIY</p>
+                    </div>
+                    <div class="toc-flow">
+                        <div class="toc-flow-row">
+                            <div class="toc-flow-box permasalahan-box">
+                                <div class="toc-flow-label">Input / Permasalahan</div>
+                                <ul>
+                                    <li>Masih ada 12–20% sekolah di bawah SKM</li>
+                                    <li>Stunting 10,70% dan kasus TB meningkat</li>
+                                    <li>Ketimpangan kualitas layanan dasar</li>
+                                </ul>
+                            </div>
+                            <div class="toc-arrow">→</div>
+                            <div class="toc-flow-box program-box">
+                                <div class="toc-flow-label">Program / Aktivitas</div>
+                                <ul>
+                                    <li>Program Peningkatan Mutu Pendidikan</li>
+                                    <li>Program Pemenuhan Kesehatan Dasar</li>
+                                    <li>Program Perlindungan Sosial</li>
+                                    <li>Program Rehabilitasi Sosial</li>
+                                </ul>
+                            </div>
+                            <div class="toc-arrow">→</div>
+                            <div class="toc-flow-box output-box">
+                                <div class="toc-flow-label">Output / Sasaran</div>
+                                <ul>
+                                    <li><strong>S1:</strong> Meningkatnya Kualitas Pendidikan</li>
+                                    <li><strong>S2:</strong> Meningkatnya Derajat Kesehatan</li>
+                                </ul>
+                            </div>
+                            <div class="toc-arrow">→</div>
+                            <div class="toc-flow-box impact-box">
+                                <div class="toc-flow-label">Outcome / Impact</div>
+                                <ul>
+                                    <li>SDM Unggul & Berdaya Saing</li>
+                                    <li>IPM di atas rata-rata nasional</li>
+                                    <li>Kontribusi pada VISI</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sasaran-detail">
+                        <div class="sasaran-card s1">
+                            <div class="sasaran-label">Sasaran 1 (S1)</div>
+                            <h4>Meningkatnya Kualitas Pendidikan</h4>
+                            <div class="indikator-list">
+                                <div class="indikator">
+                                    <span class="ind-key">Indikator Utama:</span>
+                                    <span>Persentase satuan pendidikan mencapai SKM</span>
+                                </div>
+                                <div class="indikator">
+                                    <span class="ind-key">Target 2029:</span>
+                                    <span>100% sekolah capai SKM literasi & numerasi</span>
+                                </div>
+                                <div class="indikator">
+                                    <span class="ind-key">Program Pendukung:</span>
+                                    <span>Peningkatan mutu guru, sarana-prasarana, kurikulum merdeka</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="sasaran-card s2">
+                            <div class="sasaran-label">Sasaran 2 (S2)</div>
+                            <h4>Meningkatnya Derajat Kesehatan Masyarakat</h4>
+                            <div class="indikator-list">
+                                <div class="indikator">
+                                    <span class="ind-key">Indikator Utama:</span>
+                                    <span>Angka Stunting, Angka Kesakitan, AKI, AKB</span>
+                                </div>
+                                <div class="indikator">
+                                    <span class="ind-key">Target 2029:</span>
+                                    <span>Stunting di bawah 5%, eliminasi TB terkendali</span>
+                                </div>
+                                <div class="indikator">
+                                    <span class="ind-key">Program Pendukung:</span>
+                                    <span>Posyandu, GERMAS, JKN, sanitasi lingkungan</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TUJUAN 2 -->
+                <div class="toc-panel" id="toc-t2">
+                    <div class="toc-header-card t2">
+                        <div class="toc-misi-badges">
+                            <span>Misi 3</span><span>Misi 4</span>
+                        </div>
+                        <h3>T2: Meningkatnya Kesejahteraan Masyarakat yang Merata dan Berkeadilan</h3>
+                        <p>Indikator: Indeks Pembangunan Manusia (IPM), Tingkat Kemiskinan, Gini Ratio, PDRB per Kapita
+                        </p>
+                    </div>
+                    <div class="toc-flow">
+                        <div class="toc-flow-row">
+                            <div class="toc-flow-box permasalahan-box">
+                                <div class="toc-flow-label">Input / Permasalahan</div>
+                                <ul>
+                                    <li>Ketimpangan ekonomi antar wilayah</li>
+                                    <li>UMKM & ekonomi kreatif belum optimal</li>
+                                    <li>Kualitas infrastruktur kurang merata</li>
+                                    <li>Penurunan kualitas lingkungan</li>
+                                </ul>
+                            </div>
+                            <div class="toc-arrow">→</div>
+                            <div class="toc-flow-box program-box">
+                                <div class="toc-flow-label">Program / Aktivitas</div>
+                                <ul>
+                                    <li>Program Pelatihan Kerja & Produktivitas</li>
+                                    <li>Program Pemberdayaan UMKM</li>
+                                    <li>Program Pengelolaan Lingkungan Hidup</li>
+                                    <li>Program Penataan Ruang</li>
+                                    <li>Program Pemberdayaan Masyarakat</li>
+                                </ul>
+                            </div>
+                            <div class="toc-arrow">→</div>
+                            <div class="toc-flow-box output-box">
+                                <div class="toc-flow-label">Output / Sasaran</div>
+                                <ul>
+                                    <li><strong>S3:</strong> Meningkatnya Ekonomi Lokal</li>
+                                    <li><strong>S4:</strong> Meningkatnya Keberdayaan Masy.</li>
+                                    <li><strong>S5:</strong> Infra & Lingkungan Berkualitas</li>
+                                    <li><strong>S6:</strong> Tatanan Sosial Stabil</li>
+                                </ul>
+                            </div>
+                            <div class="toc-arrow">→</div>
+                            <div class="toc-flow-box impact-box">
+                                <div class="toc-flow-label">Outcome / Impact</div>
+                                <ul>
+                                    <li>Kesejahteraan merata</li>
+                                    <li>Gini Ratio menurun</li>
+                                    <li>PDRB per kapita meningkat</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sasaran-detail">
+                        <div class="sasaran-card s3">
+                            <div class="sasaran-label">Sasaran 3 (S3)</div>
+                            <h4>Meningkatnya Ekonomi Lokal</h4>
+                            <div class="indikator-list">
+                                <div class="indikator"><span class="ind-key">Fokus:</span><span>Pariwisata, Ekonomi
+                                        Kreatif, UMKM</span></div>
+                                <div class="indikator"><span class="ind-key">Target:</span><span>Pertumbuhan ekonomi di
+                                        atas rata-rata DIY</span></div>
+                            </div>
+                        </div>
+                        <div class="sasaran-card s4">
+                            <div class="sasaran-label">Sasaran 4 (S4)</div>
+                            <h4>Meningkatnya Keberdayaan Masyarakat</h4>
+                            <div class="indikator-list">
+                                <div class="indikator"><span class="ind-key">Fokus:</span><span>Pemberdayaan kelurahan,
+                                        PKK, lembaga sosial</span></div>
+                                <div class="indikator"><span class="ind-key">Target:</span><span>Indeks Keberdayaan
+                                        Masyarakat Meningkat</span></div>
+                            </div>
+                        </div>
+                        <div class="sasaran-card s5">
+                            <div class="sasaran-label">Sasaran 5 (S5)</div>
+                            <h4>Infrastruktur & Lingkungan Berkualitas</h4>
+                            <div class="indikator-list">
+                                <div class="indikator"><span class="ind-key">Fokus:</span><span>IKA, IKLH, konektivitas,
+                                        infrastruktur layanan</span></div>
+                                <div class="indikator"><span class="ind-key">Target:</span><span>IKLH meningkat positif
+                                        setiap tahun s/d 2029</span></div>
+                            </div>
+                        </div>
+                        <div class="sasaran-card s6">
+                            <div class="sasaran-label">Sasaran 6 (S6)</div>
+                            <h4>Tatanan Sosial yang Stabil</h4>
+                            <div class="indikator-list">
+                                <div class="indikator"><span class="ind-key">Fokus:</span><span>Keharmonisan, mitigasi
+                                        konflik, perlindungan warga</span></div>
+                                <div class="indikator"><span class="ind-key">Target:</span><span>Tidak ada konflik
+                                        sosial horizontal signifikan</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TUJUAN 3 -->
+                <div class="toc-panel" id="toc-t3">
+                    <div class="toc-header-card t3">
+                        <div class="toc-misi-badges">
+                            <span>Misi 4</span><span>Misi 5</span>
+                        </div>
+                        <h3>T3: Terwujudnya Tata Pemerintahan yang Bebas Korupsi, Berkeadilan, dan Selaras dengan Tujuan
+                            Keistimewaan</h3>
+                        <p>Indikator: Indeks Reformasi Birokrasi, Opini BPK, Indeks Kepuasan Masyarakat</p>
+                    </div>
+                    <div class="toc-flow">
+                        <div class="toc-flow-row">
+                            <div class="toc-flow-box permasalahan-box">
+                                <div class="toc-flow-label">Input / Permasalahan</div>
+                                <ul>
+                                    <li>Kualitas pelayanan publik belum optimal</li>
+                                    <li>Integrasi nilai Keistimewaan DIY</li>
+                                    <li>Kapasitas aparatur pemerintah</li>
+                                </ul>
+                            </div>
+                            <div class="toc-arrow">→</div>
+                            <div class="toc-flow-box program-box">
+                                <div class="toc-flow-label">Program / Aktivitas</div>
+                                <ul>
+                                    <li>Program Reformasi Birokrasi</li>
+                                    <li>Program Pengembangan SDM Aparatur</li>
+                                    <li>Program Penguatan Keistimewaan</li>
+                                    <li>Program Pelayanan Publik Digital</li>
+                                </ul>
+                            </div>
+                            <div class="toc-arrow">→</div>
+                            <div class="toc-flow-box output-box">
+                                <div class="toc-flow-label">Output / Sasaran</div>
+                                <ul>
+                                    <li><strong>S7:</strong> Meningkatnya Kapasitas Tata Kelola</li>
+                                </ul>
+                            </div>
+                            <div class="toc-arrow">→</div>
+                            <div class="toc-flow-box impact-box">
+                                <div class="toc-flow-label">Outcome / Impact</div>
+                                <ul>
+                                    <li>Pemerintahan bersih & akuntabel</li>
+                                    <li>Opini WTP dari BPK</li>
+                                    <li>Keistimewaan DIY terjaga</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sasaran-detail">
+                        <div class="sasaran-card s7">
+                            <div class="sasaran-label">Sasaran 7 (S7)</div>
+                            <h4>Meningkatnya Kapasitas Tata Kelola Pemerintahan</h4>
+                            <div class="indikator-list">
+                                <div class="indikator"><span class="ind-key">Indikator Utama:</span><span>Indeks
+                                        Reformasi Birokrasi, Nilai SAKIP, Opini BPK</span></div>
+                                <div class="indikator"><span class="ind-key">Target 2029:</span><span>Nilai Reformasi
+                                        Birokrasi kategori "Memuaskan"</span></div>
+                                <div class="indikator"><span class="ind-key">Keistimewaan:</span><span>Program integrasi
+                                        budaya Mataram dalam tata kelola</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- LOGIC MODEL RINGKAS -->
+            <div class="logic-model">
+                <h3 class="logic-title">Ringkasan Logic Model RPJMD</h3>
+                <div class="logic-chain">
+                    <div class="logic-box">
+                        <div class="logic-icon">⚠️</div>
+                        <div class="logic-label">Permasalahan</div>
+                        <div class="logic-sub">Input & Kondisi Eksisting</div>
+                    </div>
+                    <div class="logic-arrow">⟶</div>
+                    <div class="logic-box">
+                        <div class="logic-icon">⚙️</div>
+                        <div class="logic-label">Program Kegiatan</div>
+                        <div class="logic-sub">Aktivitas Intervensi</div>
+                    </div>
+                    <div class="logic-arrow">⟶</div>
+                    <div class="logic-box">
+                        <div class="logic-icon">📦</div>
+                        <div class="logic-label">Output</div>
+                        <div class="logic-sub">Sasaran Daerah (S1–S7)</div>
+                    </div>
+                    <div class="logic-arrow">⟶</div>
+                    <div class="logic-box">
+                        <div class="logic-icon">🎯</div>
+                        <div class="logic-label">Outcome</div>
+                        <div class="logic-sub">Tujuan Strategis (T1–T3)</div>
+                    </div>
+                    <div class="logic-arrow">⟶</div>
+                    <div class="logic-box highlight-box">
+                        <div class="logic-icon">🌟</div>
+                        <div class="logic-label">Impact / VISI</div>
+                        <div class="logic-sub">Yogyakarta Unggul, Maju, Berkelanjutan</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROGRAM & KEGIATAN ===== -->
+    <section class="section" id="program">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">BAB IV</div>
+                <h2 class="section-title">Program & Kegiatan Prioritas</h2>
+                <p class="section-desc">Program-program strategis yang akan dilaksanakan oleh seluruh Organisasi
+                    Perangkat Daerah (OPD) Kota Yogyakarta periode 2025–2029.</p>
+            </div>
+            <!-- Filter per Misi -->
+            <div class="program-filter">
+                <button class="filter-btn active" onclick="filterProgram('all', this)">Semua</button>
+                <button class="filter-btn" onclick="filterProgram('m1', this)">&#127979; Misi 1 &ndash; SDM</button>
+                <button class="filter-btn" onclick="filterProgram('m2', this)">&#127807; Misi 2 &ndash;
+                    Lingkungan</button>
+                <button class="filter-btn" onclick="filterProgram('m3', this)">&#128188; Misi 3 &ndash; Ekonomi</button>
+                <button class="filter-btn" onclick="filterProgram('m4', this)">&#127963; Misi 4 &ndash; Tata
+                    Kelola</button>
+                <button class="filter-btn" onclick="filterProgram('m5', this)">&#127917; Misi 5 &ndash;
+                    Keistimewaan</button>
+            </div>
+            <div class="program-grid" id="programGrid">
+
+                <!-- MISI 1 -->
+                <div class="prog-divider" data-divider="m1">
+                    <span>&#127979; Misi 1 &mdash; Peningkatan Kualitas SDM &amp; Kesejahteraan</span>
+                </div>
+                <div class="prog-card" data-cat="m1">
+                    <div class="prog-icon">&#128218;</div>
+                    <div class="prog-misi">Misi 1</div>
+                    <h4>Program Peningkatan Mutu Pendidikan</h4>
+                    <p>Peningkatan kualitas guru, kurikulum merdeka, standar sarana pendidikan, dan pemenuhan SPM
+                        pendidikan.</p>
+                    <div class="prog-anggaran">Rp 85,4 M / tahun (Prog. Peningkatan Mutu — Tabel 182)</div>
+                </div>
+                <div class="prog-card" data-cat="m1">
+                    <div class="prog-icon">&#128137;</div>
+                    <div class="prog-misi">Misi 1</div>
+                    <h4>Program Pemenuhan Upaya Kesehatan Masyarakat</h4>
+                    <p>Pemerataan akses layanan kesehatan, penanggulangan stunting, eliminasi TB, dan penguatan RSUD
+                        serta Puskesmas.</p>
+                    <div class="prog-anggaran">Rp 78,2 M / tahun (Prog. PPUM — Tabel 182)</div>
+                </div>
+                <div class="prog-card" data-cat="m1">
+                    <div class="prog-icon">&#129330;</div>
+                    <div class="prog-misi">Misi 1</div>
+                    <h4>Program Rehabilitasi Sosial</h4>
+                    <p>Pemulihan fungsi sosial bagi penyandang masalah kesejahteraan sosial (PMKS) dan kelompok rentan.
+                    </p>
+                    <div class="prog-anggaran">Rp 3,04 M / 2025 (Dinas Sosial)</div>
+                </div>
+
+                <!-- MISI 2 -->
+                <div class="prog-divider" data-divider="m2">
+                    <span>&#127807; Misi 2 &mdash; Infrastruktur Berkualitas &amp; Lingkungan Lestari</span>
+                </div>
+                <div class="prog-card" data-cat="m2">
+                    <div class="prog-icon">&#127811;</div>
+                    <div class="prog-misi">Misi 2</div>
+                    <h4>Program Pengelolaan Lingkungan Hidup</h4>
+                    <p>Pengelolaan sampah terpadu, peningkatan kualitas air (IKA), kegiatan penghijauan, dan IKLH
+                        positif.</p>
+                    <div class="prog-anggaran">Rp 119 M / 2025 (Dinas LH)</div>
+                </div>
+                <div class="prog-card" data-cat="m2">
+                    <div class="prog-icon">&#127959;</div>
+                    <div class="prog-misi">Misi 2</div>
+                    <h4>Program Penyelenggaraan Jalan &amp; Drainase</h4>
+                    <p>Pembangunan, rehabilitasi, dan pemeliharaan infrastruktur jalan, jembatan, drainase perkotaan,
+                        dan Ruang Terbuka Hijau (RTH).</p>
+                    <div class="prog-anggaran">Rp 156 M / 2025 (Dinas PU&amp;PR)</div>
+                </div>
+
+                <!-- MISI 3 -->
+                <div class="prog-divider" data-divider="m3">
+                    <span>&#128188; Misi 3 &mdash; Pertumbuhan Ekonomi &amp; Kesejahteraan</span>
+                </div>
+                <div class="prog-card" data-cat="m3">
+                    <div class="prog-icon">&#127978;</div>
+                    <div class="prog-misi">Misi 3</div>
+                    <h4>Program Pengembangan UMKM &amp; Ekonomi Kreatif</h4>
+                    <p>Digitalisasi UMKM, fasilitasi akses pasar, pengembangan industri kreatif berbasis budaya lokal
+                        Yogyakarta.</p>
+                    <div class="prog-anggaran">Rp 12,5 M / 2025 (Dinkop UKM)</div>
+                </div>
+                <div class="prog-card" data-cat="m3">
+                    <div class="prog-icon">&#127981;</div>
+                    <div class="prog-misi">Misi 3</div>
+                    <h4>Program Pelatihan Kerja &amp; Produktivitas</h4>
+                    <p>Peningkatan keterampilan tenaga kerja, sertifikasi kompetensi, korelasi dengan kebutuhan
+                        industri.</p>
+                    <div class="prog-anggaran">Rp 1,56 M / 2025 (Disnakertrans)</div>
+                </div>
+
+                <!-- MISI 4 -->
+                <div class="prog-divider" data-divider="m4">
+                    <span>&#127963; Misi 4 &mdash; Tata Kelola Pemerintahan yang Baik</span>
+                </div>
+                <div class="prog-card" data-cat="m4">
+                    <div class="prog-icon">&#127963;</div>
+                    <div class="prog-misi">Misi 4</div>
+                    <h4>Program Penunjang Urusan Pemerintahan Daerah</h4>
+                    <p>Modernisasi layanan publik, e-government, penguatan integritas aparatur, dan pengawasan internal
+                        APIP. Mendukung Reformasi Birokrasi.</p>
+                    <div class="prog-anggaran">Rp 339 M / 2025 (Setda, DPRD, OPD)</div>
+                </div>
+
+                <!-- MISI 5 -->
+                <div class="prog-divider" data-divider="m5">
+                    <span>&#127917; Misi 5 &mdash; Penyelenggaraan Keistimewaan DIY</span>
+                </div>
+                <div class="prog-card" data-cat="m5">
+                    <div class="prog-icon">&#127917;</div>
+                    <div class="prog-misi">Misi 5</div>
+                    <h4>Program Penguatan Keistimewaan DIY</h4>
+                    <p>Pelestarian budaya, seni tradisi, kerajinan, bangunan cagar budaya, dan penguatan identitas
+                        Yogyakarta sesuai tujuan Keistimewaan.</p>
+                    <div class="prog-anggaran">Sumber: Dana Keistimewaan (Disbudpar)</div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ANGGARAN ===== -->
+    <section class="section section-alt" id="anggaran">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-badge">BAB V</div>
+                <h2 class="section-title">Pagu & Proporsi Anggaran</h2>
+                <p class="section-desc">Alokasi anggaran indikatif lima tahun (2025–2029) berdasarkan misi pembangunan
+                    dan sektor prioritas.</p>
+            </div>
+
+            <!-- PROPORSI CHART -->
+            <div class="budget-overview">
+                <div class="budget-total">
+                    <div class="budget-total-label">Total Belanja Daerah 5 Tahun (Tabel 176 RPJMD)</div>
+                    <div class="budget-total-val">Rp 10,54 Triliun</div>
+                    <div class="budget-total-sub">Proyeksi Keuangan Daerah Kota Yogyakarta 2025–2029 — Data Dokumen
+                        RPJMD
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="budget-charts-container"
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 2rem; margin-bottom: 2rem;">
+                <div class="chart-box"
+                    style="background:#fff; padding:1.5rem; border-radius:12px; box-shadow:0 4px 6px rgba(0,0,0,0.05); border:1px solid #e2e8f0;">
+                    <h3 style="text-align:center; color:#0f172a; margin-bottom:1rem; font-size:1.1rem;">Proporsi Pagu
+                        per Misi (2025)</h3>
+                    <div style="position: relative; height:350px; width:100%;">
+                        <canvas id="paguMisiChart"></canvas>
+                    </div>
+                </div>
+                <div class="chart-box"
+                    style="background:#fff; padding:1.5rem; border-radius:12px; box-shadow:0 4px 6px rgba(0,0,0,0.05); border:1px solid #e2e8f0;">
+                    <h3 style="text-align:center; color:#0f172a; margin-bottom:1rem; font-size:1.1rem;">Komposisi Jenis
+                        Belanja</h3>
+                    <div style="position: relative; height:350px; width:100%;">
+                        <canvas id="jenisBelanjaChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tabel pagu per tahun -->
+            <!-- Tabel Proyeksi APBD Tahunan -->
+            <div class="tahunan-section" style="margin-top: 4rem;">
+                <div style="text-align: center; margin-bottom: 2rem;">
+                    <h3 style="font-size: 1.5rem; color: #0f172a;">Proyeksi Kapasitas Fiskal (2025-2029)</h3>
+                    <p style="color: #64748b;">Estimasi rasio Pendapatan dan Pembiayaan Daerah per Tahun</p>
+                </div>
+                <div class="table-responsive">
+                    <table class="apbd-table" id="tahunan-table">
+                        <thead>
+                            <tr>
+                                <th>Tahun</th>
+                                <th>Proyeksi Pendapatan</th>
+                                <th>Proyeksi Belanja</th>
+                                <th>Surplus / (Defisit)</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tahunan-tbody">
+                            <!-- Injeksi JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="budget-table-wrapper">
+                <h3 class="table-title">Proyeksi Keuangan Daerah Per Tahun — Tabel 176 RPJMD (Rp Triliun)</h3>
+                <div class="table-scroll">
+                    <table class="budget-table">
+                        <thead>
+                            <tr>
+                                <th>Jenis Belanja</th>
+                                <th>2025</th>
+                                <th>2026</th>
+                                <th>2027</th>
+                                <th>2028</th>
+                                <th>2029</th>
+                                <th>Total 5 Tahun</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="row-m1">
+                                <td><span class="t-badge m1-b">BO</span> Belanja Operasi</td>
+                                <td>1,85 T</td>
+                                <td>1,87 T</td>
+                                <td>1,90 T</td>
+                                <td>1,95 T</td>
+                                <td>2,00 T</td>
+                                <td><strong>9,57 T</strong></td>
+                            </tr>
+                            <tr class="row-m3">
+                                <td><span class="t-badge m3-b">BM</span> Belanja Modal</td>
+                                <td>0,23 T</td>
+                                <td>0,14 T</td>
+                                <td>0,14 T</td>
+                                <td>0,14 T</td>
+                                <td>0,15 T</td>
+                                <td><strong>0,80 T</strong></td>
+                            </tr>
+                            <tr class="row-m4">
+                                <td><span class="t-badge m4-b">BT</span> Belanja Tidak Terduga</td>
+                                <td>0,10 T</td>
+                                <td>0,01 T</td>
+                                <td>0,02 T</td>
+                                <td>0,02 T</td>
+                                <td>0,02 T</td>
+                                <td><strong>0,16 T</strong></td>
+                            </tr>
+                            <tr class="row-m5">
+                                <td><span class="t-badge m5-b">TR</span> Transfer</td>
+                                <td>0,001 T</td>
+                                <td>0,001 T</td>
+                                <td>0,001 T</td>
+                                <td>0,001 T</td>
+                                <td>0,001 T</td>
+                                <td><strong>0,006 T</strong></td>
+                            </tr>
+                            <tr class="row-total">
+                                <td><strong>TOTAL BELANJA DAERAH</strong></td>
+                                <td><strong>2,18 T</strong></td>
+                                <td><strong>2,03 T</strong></td>
+                                <td><strong>2,06 T</strong></td>
+                                <td><strong>2,11 T</strong></td>
+                                <td><strong>2,17 T</strong></td>
+                                <td><strong>10,54 T</strong></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="table-note">✅ Data aktual bersumber dari <strong>Tabel 176. Proyeksi Keuangan Daerah Kota
+                        Yogyakarta Tahun 2025–2030</strong>, halaman 264 dokumen RPJMD Kota Yogyakarta 2025–2029. Angka
+                    per tahun: 2025=Rp 2.180.516.463.311 | 2026=Rp 2.025.195.219.039 | 2027=Rp 2.058.636.823.235 |
+                    2028=Rp 2.109.619.762.922 | 2029=Rp 2.165.611.854.459. Kolom 2025 merupakan APBD, 2026–2029 adalah
+                    proyeksi (R PAPBD).</div>
+            </div>
+
+            <!-- Tabel Indikator Kinerja Strategis -->
+            <div class="budget-table-wrapper" style="margin-top:2rem">
+                <h3 class="table-title">Indikator Kinerja Makro & Target Tahunan (Aktual RPJMD)</h3>
+                <div class="table-scroll">
+                    <table class="budget-table">
+                        <thead>
+                            <tr>
+                                <th>Indikator</th>
+                                <th>Base</th>
+                                <th>2025</th>
+                                <th>2026</th>
+                                <th>2027</th>
+                                <th>2028</th>
+                                <th>2029</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="row-m1">
+                                <td>Indeks Pembangunan Manusia (IPM)</td>
+                                <td>88.90</td>
+                                <td>89.11</td>
+                                <td>89.12</td>
+                                <td>89.13</td>
+                                <td>89.14</td>
+                                <td><strong>89.15</strong></td>
+                            </tr>
+                            <tr class="row-m2">
+                                <td>Tingkat Kemiskinan (%)</td>
+                                <td>6.50</td>
+                                <td>5.84–6.26</td>
+                                <td>Menurun</td>
+                                <td>Menurun</td>
+                                <td>Menurun</td>
+                                <td><strong>&lt; 5%</strong></td>
+                            </tr>
+                            <tr class="row-m3">
+                                <td>Pertumbuhan Ekonomi (%)</td>
+                                <td>4.80</td>
+                                <td>5.05–6.02</td>
+                                <td>Meningkat</td>
+                                <td>Meningkat</td>
+                                <td>Meningkat</td>
+                                <td><strong>&gt; 6%</strong></td>
+                            </tr>
+                            <tr class="row-m4">
+                                <td>Indeks Gini Ratio</td>
+                                <td>0.410</td>
+                                <td>0.385–0.450</td>
+                                <td>Menurun</td>
+                                <td>Menurun</td>
+                                <td>Menurun</td>
+                                <td><strong>&lt; 0.38</strong></td>
+                            </tr>
+                            <tr class="row-m5">
+                                <td>Prevalensi Stunting (%)</td>
+                                <td>10.70</td>
+                                <td>&lt; 10</td>
+                                <td>&lt; 8</td>
+                                <td>&lt; 7</td>
+                                <td>&lt; 6</td>
+                                <td><strong>&lt; 5</strong></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="table-note">✅ Data bersumber dari dokumen RPJMD Kota Yogyakarta 2025–2029 Bab III (Tujuan &
+                    Sasaran) dan Bab V (Indikator Kinerja).</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">🏛️</div>
+                    <h3>RPJMD Kota Yogyakarta</h3>
+                    <p>Rencana Pembangunan Jangka Menengah Daerah 2025–2029</p>
+                    <p class="footer-perda">Peraturan Daerah Kota Yogyakarta Tahun 2024</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigasi</h4>
+                    <ul>
+                        <li><a href="#isu">Isu Strategis</a></li>
+                        <li><a href="#permasalahan">Permasalahan Daerah</a></li>
+                        <li><a href="#visi-misi">Visi & Misi</a></li>
+                        <li><a href="#toc">Theory of Change</a></li>
+                        <li><a href="#program">Program Kegiatan</a></li>
+                        <li><a href="#anggaran">Pagu Anggaran</a></li>
+                    </ul>
+                </div>
+                <div class="footer-info">
+                    <h4>Sumber Data</h4>
+                    <p>Dokumen RPJMD Kota Yogyakarta 2025–2029 yang telah ditetapkan melalui Peraturan Daerah Kota
+                        Yogyakarta.</p>
+                    <a href="https://ppid-files.jogjakota.go.id/assets/instansi/ppid-files/files/perda-rpjmd-kota-yogyakarta-2025-2029-19925.pdf"
+                        target="_blank" class="footer-link-btn">📄 Unduh Dokumen RPJMD</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Analisis RPJMD Kota Yogyakarta — Tugas Mata Kuliah Perencanaan Pembangunan Daerah</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Back to Top Button (Fix I) -->
+    <button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})"
+        title="Kembali ke atas">&#8679;</button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

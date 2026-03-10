@@ -1,0 +1,847 @@
+{
+  "metadata": {
+    "title": "RPJMD Kota Yogyakarta 2025-2029",
+    "source_url": "https://ppid-files.jogjakota.go.id/assets/instansi/ppid-files/files/perda-rpjmd-kota-yogyakarta-2025-2029-19925.pdf",
+    "total_budget": 10540000000000,
+    "total_budget_str": "Rp 10,54 Triliun"
+  },
+  "isu_strategis": [
+    {
+      "id": "isu-1",
+      "title": "Kualitas Pendidikan & Daya Saing SDM",
+      "desc": "Kesenjangan kualitas pendidikan antar wilayah, kompetensi angkatan kerja yang belum adaptif, serta rendahnya literasi warga.",
+      "icon": "fas fa-user-graduate"
+    },
+    {
+      "id": "isu-2",
+      "title": "Kesehatan & Pengendalian Penyakit",
+      "desc": "Tantangan percepatan penurunan prevalensi stunting, eliminasi penyakit menular (TB), serta pemerataan faskes primer.",
+      "icon": "fas fa-heartbeat"
+    },
+    {
+      "id": "isu-3",
+      "title": "Lingkungan & Penanggulangan Bencana",
+      "desc": "Penurunan Indeks Kualitas Air (IKA), minimnya RTH publik, dan persoalan darurat sampah perkotaan yang kronis.",
+      "icon": "fas fa-leaf"
+    },
+    {
+      "id": "isu-4",
+      "title": "Transformasi Ekonomi & UMKM",
+      "desc": "Perlunya resiliensi ekonomi lokal pasca-pandemi, adopsi ekosistem digital UMKM, dan optimalisasi pariwisata berkelanjutan.",
+      "icon": "fas fa-chart-line"
+    },
+    {
+      "id": "isu-5",
+      "title": "Tata Kelola Birokrasi Terintegrasi",
+      "desc": "Belum optimalnya pelaksanaan Sistem Merit, kualitas pelayanan publik digital, dan transparansi tata kelola (Opini WTP).",
+      "icon": "fas fa-landmark"
+    },
+    {
+      "id": "isu-6",
+      "title": "Ketimpangan Sosial & Kemiskinan",
+      "desc": "Masih tingginya rasio gini (ketimpangan pendapatan) serta kerentanan sosial pada masyarakat berpenghasilan rendah.",
+      "icon": "fas fa-hands-helping"
+    }
+  ],
+  "permasalahan": [
+    {
+      "id": "prob-1",
+      "title": "Kualitas pendidikan dan daya literasi warga yang belum merata di semua kemantren."
+    },
+    {
+      "id": "prob-2",
+      "title": "Prevalensi stunting (10.7%) dan tingginya beban ganda penyakit (menular & tidak menular)."
+    },
+    {
+      "id": "prob-3",
+      "title": "Tingkat kemiskinan (6.5%) dan ketimpangan pendapatan penduduk (Gini Ratio 0.410)."
+    },
+    {
+      "id": "prob-4",
+      "title": "Daya saing UMKM lokal masih rendah dan lambatnya adopsi teknologi oleh pelaku usaha."
+    },
+    {
+      "id": "prob-5",
+      "title": "Indeks Kualitas Air yang menurun (cemaran E.coli), serta volume sampah kota yang tinggi."
+    },
+    {
+      "id": "prob-6",
+      "title": "Kualitas infrastruktur jalan dan sistem drainase yang rawan genangan air di kawasan padat."
+    },
+    {
+      "id": "prob-7",
+      "title": "Kapasitas SDM aparatur pemerintah yang belum sepenuhnya adaptif terhadap reformasi digital."
+    },
+    {
+      "id": "prob-8",
+      "title": "Penggalian dan pemanfaatan nilai keistimewaan DIY yang belum optimal di akar rumput masyarakat."
+    }
+  ],
+  "visi": "Terwujudnya Kota Yogyakarta yang Unggul dalam Kualitas Hidup Masyarakat, Berkeadilan, dan Berkelanjutan dengan Semangat Keistimewaan",
+  "misi": [
+    {
+      "id": "Misi 1",
+      "text": "Meningkatkan kualitas sumber daya manusia yang berdaya saing, berbudaya, dan sejahtera."
+    },
+    {
+      "id": "Misi 2",
+      "text": "Membangun lingkungan perkotaan yang berkualitas, aman, lestari, dan berkelanjutan."
+    },
+    {
+      "id": "Misi 3",
+      "text": "Mewujudkan perekonomian perkotaan yang inklusif, tangguh, dan berbasis keunggulan lokal."
+    },
+    {
+      "id": "Misi 4",
+      "text": "Mewujudkan tata kelola pemerintahan yang bersih, melayani, dan berkeadilan."
+    },
+    {
+      "id": "Misi 5",
+      "text": "Menyelenggarakan Keistimewaan DIY dalam penyelenggaraan pemerintahan, pembangunan, dan pembinaan kemasyarakatan."
+    }
+  ],
+  "tujuan_sasaran": [
+    {
+      "tujuan_id": "T1",
+      "tujuan_text": "Meningkatnya Kualitas Sumber Daya Manusia, Ekonomi Inklusif, dan Ketahanan Sosial Masyarakat",
+      "indikator": "IPM, Angka Kemiskinan, Gini Ratio, Prevalensi Stunting",
+      "misi_terkait": [
+        "Misi 1",
+        "Misi 2"
+      ],
+      "sasaran": [
+        {
+          "sasaran_id": "S1",
+          "sasaran_text": "Meningkatnya Kualitas Pendidikan",
+          "target": "100% sekolah capai SKM literasi & numerasi"
+        },
+        {
+          "sasaran_id": "S2",
+          "sasaran_text": "Meningkatnya Derajat Kesehatan Masyarakat",
+          "target": "Stunting <5%, eliminasi TB terkendali"
+        }
+      ]
+    },
+    {
+      "tujuan_id": "T2",
+      "tujuan_text": "Meningkatnya Kesejahteraan Masyarakat yang Merata dan Berkeadilan",
+      "indikator": "IPM, Tingkat Kemiskinan, Gini Ratio, PDRB per Kapita, IKLH",
+      "misi_terkait": [
+        "Misi 3",
+        "Misi 4"
+      ],
+      "sasaran": [
+        {
+          "sasaran_id": "S3",
+          "sasaran_text": "Meningkatnya Ekonomi Lokal",
+          "target": "Pertumbuhan ekonomi >6%, di atas rata-rata DIY"
+        },
+        {
+          "sasaran_id": "S4",
+          "sasaran_text": "Meningkatnya Keberdayaan Masyarakat",
+          "target": "Indeks Keberdayaan Masyarakat Meningkat"
+        },
+        {
+          "sasaran_id": "S5",
+          "sasaran_text": "Infrastruktur & Lingkungan Berkualitas",
+          "target": "IKLH meningkat positif setiap tahun s/d 2029"
+        },
+        {
+          "sasaran_id": "S6",
+          "sasaran_text": "Tatanan Sosial yang Stabil",
+          "target": "Tidak ada konflik sosial horizontal signifikan"
+        }
+      ]
+    },
+    {
+      "tujuan_id": "T3",
+      "tujuan_text": "Terwujudnya Tata Pemerintahan yang Bebas Korupsi, Berkeadilan, dan Selaras Keistimewaan DIY",
+      "indikator": "Indeks Reformasi Birokrasi, Nilai SAKIP, Opini BPK, IKM",
+      "misi_terkait": [
+        "Misi 4",
+        "Misi 5"
+      ],
+      "sasaran": [
+        {
+          "sasaran_id": "S7",
+          "sasaran_text": "Meningkatnya Kapasitas Tata Kelola Pemerintahan",
+          "target": "Nilai Reformasi Birokrasi kategori 'Memuaskan'"
+        }
+      ]
+    }
+  ],
+  "program": [
+    {
+      "misi": "1",
+      "nama": "Program Peningkatan Mutu Pendidikan",
+      "opd": "Dinas Pendidikan",
+      "sasaran": "S1",
+      "pagu": "Rp 991 M (est. total Misi 1)",
+      "desc": "Implementasi kurikulum merdeka, peningkatan kapasitas guru, dan beasiswa rentan putus sekolah."
+    },
+    {
+      "misi": "1",
+      "nama": "Program Pelayanan Kesehatan Primer",
+      "opd": "Dinas Kesehatan",
+      "sasaran": "S2",
+      "pagu": "Tergabung di Misi 1",
+      "desc": "Operasionalisasi Puskesmas paripurna, intervensi spesifik stunting, JKN 100% UHC."
+    },
+    {
+      "misi": "2",
+      "nama": "Program Pengelolaan Persampahan",
+      "opd": "Dinas Lingkungan Hidup",
+      "sasaran": "S5",
+      "pagu": "Rp 487 M (est. total Misi 2)",
+      "desc": "Revitalisasi TPS3R, pengadaan insinerator minim emisi, satgas sampah kemantren."
+    },
+    {
+      "misi": "2",
+      "nama": "Program Penataan Infrastruktur Kawasan Kumuh",
+      "opd": "Dinas PUPKP",
+      "sasaran": "S5",
+      "pagu": "Tergabung di Misi 2",
+      "desc": "Perbaikan kualitas jalan lingkungan, sanitasi komunal, dan drainase bebas genangan."
+    },
+    {
+      "misi": "3",
+      "nama": "Program Pemberdayaan UMKM & Koperasi",
+      "opd": "Dinas Koperasi & UKM",
+      "sasaran": "S3",
+      "pagu": "Rp 175 M (est. total Misi 3)",
+      "desc": "Pelatihan on-boarding digital, inkubator bisnis lokal, bantuan KUR mudah."
+    },
+    {
+      "misi": "3",
+      "nama": "Program Pengembangan Pariwisata Kreatif",
+      "opd": "Dinas Pariwisata",
+      "sasaran": "S3",
+      "pagu": "Tergabung di Misi 3",
+      "desc": "Penataan kawasan cagar budaya, event pariwisata bulanan skala nasional."
+    },
+    {
+      "misi": "4",
+      "nama": "Program Reformasi Birokrasi & Digitalisasi",
+      "opd": "Inspektorat / Diskominfosan",
+      "sasaran": "S7",
+      "pagu": "Rp 339 M (est. total Misi 4)",
+      "desc": "Optimalisasi Mal Pelayanan Publik (MPP) digital, integrasi data JSS."
+    },
+    {
+      "misi": "5",
+      "nama": "Program Pelestarian Budaya Mataram",
+      "opd": "Dinas Kebudayaan",
+      "sasaran": "S7",
+      "pagu": "Rp 113 M (est. total Misi 5)",
+      "desc": "Integrasi nilai Keistimewaan dalam tata kelola kelurahan dan kurikulum sekolah."
+    },
+    {
+      "misi": "3",
+      "nama": "Program Perizinan dan Pendaftaran",
+      "opd": "Dinas Kesehatan",
+      "sasaran": "S3",
+      "pagu": "Rp 30 M",
+      "desc": "Implementasi strategi pembangunan daerah jangka menengah terintegrasi."
+    },
+    {
+      "misi": "3",
+      "nama": "Program Pengelolaan Keuangan",
+      "opd": "Dinas Pariwisata",
+      "sasaran": "S3",
+      "pagu": "Rp 9 M",
+      "desc": "Mendorong capaian indikator makro pembangunan kota berkelanjutan."
+    },
+    {
+      "misi": "4",
+      "nama": "Program Pengelolaan Pendapatan",
+      "opd": "Dinas Kesehatan",
+      "sasaran": "S7",
+      "pagu": "Rp 17 M",
+      "desc": "Fokus pada peningkatan tata kelola dan pelayanan masyarakat secara inklusif."
+    },
+    {
+      "misi": "5",
+      "nama": "Program Penyelenggaraan Lalu",
+      "opd": "Dinas Pekerjaan Umum, Perumahan dan Kawasan Permukiman",
+      "sasaran": "S7",
+      "pagu": "Rp 4 M",
+      "desc": "Mendorong capaian indikator makro pembangunan kota berkelanjutan."
+    },
+    {
+      "misi": "2",
+      "nama": "Program Perencanaan Lingkungan",
+      "opd": "Dinas Lingkungan Hidup",
+      "sasaran": "S5",
+      "pagu": "Rp 2 M",
+      "desc": "Mendorong capaian indikator makro pembangunan kota berkelanjutan."
+    },
+    {
+      "misi": "4",
+      "nama": "Program Dukungan Pelaksanaan",
+      "opd": "Dinas Tata Ruang",
+      "sasaran": "S4",
+      "pagu": "Rp 20 M",
+      "desc": "Mendorong capaian indikator makro pembangunan kota berkelanjutan."
+    },
+    {
+      "misi": "1",
+      "nama": "Program Peningkatan Ketenteraman",
+      "opd": "Dinas Pariwisata",
+      "sasaran": "S2",
+      "pagu": "Rp 1 M",
+      "desc": "Fokus pada peningkatan tata kelola dan pelayanan masyarakat secara inklusif."
+    },
+    {
+      "misi": "4",
+      "nama": "Program Penyelenggaraan Pengawasan",
+      "opd": "Dinas Koperasi dan UKM",
+      "sasaran": "S7",
+      "pagu": "Rp 33 M",
+      "desc": "Mendorong capaian indikator makro pembangunan kota berkelanjutan."
+    },
+    {
+      "misi": "5",
+      "nama": "Program Penunjang Urusan",
+      "opd": "Dinas Penanaman Modal dan Pelayanan Terpadu Satu Pintu",
+      "sasaran": "S7",
+      "pagu": "Rp 17 M",
+      "desc": "Fokus pada peningkatan tata kelola dan pelayanan masyarakat secara inklusif."
+    },
+    {
+      "misi": "3",
+      "nama": "Program Penyelenggaraan Penataan",
+      "opd": "Dinas Perhubungan",
+      "sasaran": "S3",
+      "pagu": "Rp 28 M",
+      "desc": "Fokus pada peningkatan tata kelola dan pelayanan masyarakat secara inklusif."
+    },
+    {
+      "misi": "1",
+      "nama": "Program Pencatatan Sipil",
+      "opd": "Dinas Pariwisata",
+      "sasaran": "S1",
+      "pagu": "Rp 4 M",
+      "desc": "Fokus pada peningkatan tata kelola dan pelayanan masyarakat secara inklusif."
+    },
+    {
+      "misi": "2",
+      "nama": "Program Penguatan Ideologi",
+      "opd": "Dinas Kebudayaan (Kundha Kabudayan)",
+      "sasaran": "S5",
+      "pagu": "Rp 16 M",
+      "desc": "Fokus pada peningkatan tata kelola dan pelayanan masyarakat secara inklusif."
+    },
+    {
+      "misi": "1",
+      "nama": "Program Pengawasan Keamanan",
+      "opd": "Dinas Kesehatan",
+      "sasaran": "S2",
+      "pagu": "Rp 16 M",
+      "desc": "Fokus pada peningkatan tata kelola dan pelayanan masyarakat secara inklusif."
+    },
+    {
+      "misi": "5",
+      "nama": "Program Peningkatan Kapasitas",
+      "opd": "Dinas Pekerjaan Umum, Perumahan dan Kawasan Permukiman",
+      "sasaran": "S7",
+      "pagu": "Rp 11 M",
+      "desc": "Fokus pada peningkatan tata kelola dan pelayanan masyarakat secara inklusif."
+    },
+    {
+      "misi": "1",
+      "nama": "Program Peningkatan Daya",
+      "opd": "Dinas Koperasi dan UKM",
+      "sasaran": "S2",
+      "pagu": "Rp 6 M",
+      "desc": "Fokus pada peningkatan tata kelola dan pelayanan masyarakat secara inklusif."
+    },
+    {
+      "misi": "4",
+      "nama": "Program Penggunaan dan Pemasaran",
+      "opd": "Dinas Kebudayaan (Kundha Kabudayan)",
+      "sasaran": "S7",
+      "pagu": "Rp 9 M",
+      "desc": "Fokus pada peningkatan tata kelola dan pelayanan masyarakat secara inklusif."
+    },
+    {
+      "misi": "2",
+      "nama": "Program Pengembangan Usaha",
+      "opd": "Dinas Kebudayaan (Kundha Kabudayan)",
+      "sasaran": "S5",
+      "pagu": "Rp 27 M",
+      "desc": "Mendorong capaian indikator makro pembangunan kota berkelanjutan."
+    },
+    {
+      "misi": "3",
+      "nama": "Program Pengelolaan Data",
+      "opd": "Dinas Pendidikan, Pemuda dan Olahraga",
+      "sasaran": "S3",
+      "pagu": "Rp 28 M",
+      "desc": "Fokus pada peningkatan tata kelola dan pelayanan masyarakat secara inklusif."
+    },
+    {
+      "misi": "1",
+      "nama": "Program Penelitian dan Pengembangan",
+      "opd": "Dinas Pemberdayaan Perempuan dan Perlindungan Anak",
+      "sasaran": "S1",
+      "pagu": "Rp 13 M",
+      "desc": "Mendorong capaian indikator makro pembangunan kota berkelanjutan."
+    },
+    {
+      "misi": "3",
+      "nama": "Program Pengendalian Izin",
+      "opd": "Dinas Pendidikan, Pemuda dan Olahraga",
+      "sasaran": "S3",
+      "pagu": "Rp 10 M",
+      "desc": "Implementasi strategi pembangunan daerah jangka menengah terintegrasi."
+    },
+    {
+      "misi": "3",
+      "nama": "Program Perencanaan dan Pembangunan",
+      "opd": "Dinas Sosial, Tenaga Kerja dan Transmigrasi",
+      "sasaran": "S3",
+      "pagu": "Rp 11 M",
+      "desc": "Fokus pada peningkatan tata kelola dan pelayanan masyarakat secara inklusif."
+    },
+    {
+      "misi": "5",
+      "nama": "Program Prioritas RPJMD",
+      "opd": "Dinas Kebudayaan (Kundha Kabudayan)",
+      "sasaran": "S7",
+      "pagu": "Rp 36 M",
+      "desc": "Fokus pada peningkatan tata kelola dan pelayanan masyarakat secara inklusif."
+    },
+    {
+      "misi": "2",
+      "nama": "Program Pengendalian Bahan",
+      "opd": "Dinas Perindustrian dan Perdagangan",
+      "sasaran": "S5",
+      "pagu": "Rp 12 M",
+      "desc": "Implementasi strategi pembangunan daerah jangka menengah terintegrasi."
+    },
+    {
+      "misi": "2",
+      "nama": "Program  Prioritas RPJMD",
+      "opd": "Dinas Pariwisata",
+      "sasaran": "S5",
+      "pagu": "Rp 32 M",
+      "desc": "Fokus pada peningkatan tata kelola dan pelayanan masyarakat secara inklusif."
+    },
+    {
+      "misi": "1",
+      "nama": "Program Pengelolaan Informasi",
+      "opd": "Dinas Koperasi dan UKM",
+      "sasaran": "S2",
+      "pagu": "Rp 15 M",
+      "desc": "Implementasi strategi pembangunan daerah jangka menengah terintegrasi."
+    },
+    {
+      "misi": "3",
+      "nama": "Program Pengembangan Kapasitas",
+      "opd": "Dinas Kebudayaan (Kundha Kabudayan)",
+      "sasaran": "S3",
+      "pagu": "Rp 37 M",
+      "desc": "Fokus pada peningkatan tata kelola dan pelayanan masyarakat secara inklusif."
+    },
+    {
+      "misi": "1",
+      "nama": "Program Penyediaan dan Pengembangan",
+      "opd": "Dinas Pariwisata",
+      "sasaran": "S1",
+      "pagu": "Rp 33 M",
+      "desc": "Fokus pada peningkatan tata kelola dan pelayanan masyarakat secara inklusif."
+    },
+    {
+      "misi": "5",
+      "nama": "Program Penyelenggaraan Jalan",
+      "opd": "Dinas Lingkungan Hidup",
+      "sasaran": "S7",
+      "pagu": "Rp 3 M",
+      "desc": "Mendorong capaian indikator makro pembangunan kota berkelanjutan."
+    },
+    {
+      "misi": "4",
+      "nama": "Program Kepegawaian Daerah",
+      "opd": "Badan Kepegawaian dan Pengembangan SDM",
+      "sasaran": "S7",
+      "pagu": "Rp 19 M",
+      "desc": "Fokus pada peningkatan tata kelola dan pelayanan masyarakat secara inklusif."
+    },
+    {
+      "misi": "4",
+      "nama": "Program  Pemerintahan Dan",
+      "opd": "Dinas Pemberdayaan Perempuan dan Perlindungan Anak",
+      "sasaran": "S7",
+      "pagu": "Rp 12 M",
+      "desc": "Mendorong capaian indikator makro pembangunan kota berkelanjutan."
+    },
+    {
+      "misi": "2",
+      "nama": "Program Pengelolaan Sumber",
+      "opd": "Dinas Koperasi dan UKM",
+      "sasaran": "S5",
+      "pagu": "Rp 29 M",
+      "desc": "Fokus pada peningkatan tata kelola dan pelayanan masyarakat secara inklusif."
+    },
+    {
+      "misi": "2",
+      "nama": "Program Strategis Walikota",
+      "opd": "Dinas Koperasi dan UKM",
+      "sasaran": "S5",
+      "pagu": "Rp 34 M",
+      "desc": "Fokus pada peningkatan tata kelola dan pelayanan masyarakat secara inklusif."
+    },
+    {
+      "misi": "4",
+      "nama": "Program Pembinaan Dan",
+      "opd": "Dinas Pariwisata",
+      "sasaran": "S4",
+      "pagu": "Rp 31 M",
+      "desc": "Mendorong capaian indikator makro pembangunan kota berkelanjutan."
+    },
+    {
+      "misi": "3",
+      "nama": "Program Pengembangan SDM",
+      "opd": "Dinas Pekerjaan Umum, Perumahan dan Kawasan Permukiman",
+      "sasaran": "S3",
+      "pagu": "Rp 4 M",
+      "desc": "Fokus pada peningkatan tata kelola dan pelayanan masyarakat secara inklusif."
+    },
+    {
+      "misi": "2",
+      "nama": "Program Penempatan Tenaga",
+      "opd": "Dinas Lingkungan Hidup",
+      "sasaran": "S5",
+      "pagu": "Rp 14 M",
+      "desc": "Fokus pada peningkatan tata kelola dan pelayanan masyarakat secara inklusif."
+    },
+    {
+      "misi": "4",
+      "nama": "Program  Indikator Outcome",
+      "opd": "Dinas Pemberdayaan Perempuan dan Perlindungan Anak",
+      "sasaran": "S4",
+      "pagu": "Rp 28 M",
+      "desc": "Mendorong capaian indikator makro pembangunan kota berkelanjutan."
+    },
+    {
+      "misi": "5",
+      "nama": "Program Peningkatan Diversifikasi",
+      "opd": "Dinas Pekerjaan Umum, Perumahan dan Kawasan Permukiman",
+      "sasaran": "S7",
+      "pagu": "Rp 16 M",
+      "desc": "Fokus pada peningkatan tata kelola dan pelayanan masyarakat secara inklusif."
+    },
+    {
+      "misi": "1",
+      "nama": "Program Pengelolaan Perikanan",
+      "opd": "Dinas Pariwisata",
+      "sasaran": "S1",
+      "pagu": "Rp 22 M",
+      "desc": "Mendorong capaian indikator makro pembangunan kota berkelanjutan."
+    },
+    {
+      "misi": "5",
+      "nama": "Program  Penyelenggaraan Keistimewaan",
+      "opd": "Dinas Kebudayaan (Kundha Kabudayan)",
+      "sasaran": "S7",
+      "pagu": "Rp 22 M",
+      "desc": "Fokus pada peningkatan tata kelola dan pelayanan masyarakat secara inklusif."
+    },
+    {
+      "misi": "1",
+      "nama": "Program Prioritas  Nasional",
+      "opd": "Dinas Pekerjaan Umum, Perumahan dan Kawasan Permukiman",
+      "sasaran": "S1",
+      "pagu": "Rp 19 M",
+      "desc": "Fokus pada peningkatan tata kelola dan pelayanan masyarakat secara inklusif."
+    },
+    {
+      "misi": "5",
+      "nama": "Program Promosi Penanaman",
+      "opd": "Dinas Pemberdayaan Perempuan dan Perlindungan Anak",
+      "sasaran": "S7",
+      "pagu": "Rp 39 M",
+      "desc": "Implementasi strategi pembangunan daerah jangka menengah terintegrasi."
+    },
+    {
+      "misi": "5",
+      "nama": "Program Keistimewaan",
+      "opd": "Dinas Kebudayaan (Kundha Kabudayan)",
+      "sasaran": "S7",
+      "pagu": "Rp 9 M",
+      "desc": "Implementasi strategi pembangunan daerah jangka menengah terintegrasi."
+    },
+    {
+      "misi": "3",
+      "nama": "Program Penyelenggaraan Urusan",
+      "opd": "Dinas Tata Ruang",
+      "sasaran": "S3",
+      "pagu": "Rp 22 M",
+      "desc": "Fokus pada peningkatan tata kelola dan pelayanan masyarakat secara inklusif."
+    },
+    {
+      "misi": "4",
+      "nama": "Program Pemenuhan Hak",
+      "opd": "Dinas Perindustrian dan Perdagangan",
+      "sasaran": "S6",
+      "pagu": "Rp 34 M",
+      "desc": "Implementasi strategi pembangunan daerah jangka menengah terintegrasi."
+    },
+    {
+      "misi": "2",
+      "nama": "Program Pemberdayaan dan Peningkatan",
+      "opd": "Dinas Perhubungan",
+      "sasaran": "S5",
+      "pagu": "Rp 20 M",
+      "desc": "Fokus pada peningkatan tata kelola dan pelayanan masyarakat secara inklusif."
+    },
+    {
+      "misi": "1",
+      "nama": "Program Pengembangan Iklim",
+      "opd": "Dinas Koperasi dan UKM",
+      "sasaran": "S2",
+      "pagu": "Rp 37 M",
+      "desc": "Fokus pada peningkatan tata kelola dan pelayanan masyarakat secara inklusif."
+    },
+    {
+      "misi": "4",
+      "nama": "Program Pemberdayaan Sosial",
+      "opd": "Dinas Sosial, Tenaga Kerja dan Transmigrasi",
+      "sasaran": "S6",
+      "pagu": "Rp 16 M",
+      "desc": "Implementasi strategi pembangunan daerah jangka menengah terintegrasi."
+    },
+    {
+      "misi": "1",
+      "nama": "Program Pengelolaan Pendidikan",
+      "opd": "Dinas Pendidikan, Pemuda dan Olahraga",
+      "sasaran": "S1",
+      "pagu": "Rp 17 M",
+      "desc": "Mendorong capaian indikator makro pembangunan kota berkelanjutan."
+    },
+    {
+      "misi": "1",
+      "nama": "Program Penyelesaian Ganti",
+      "opd": "Dinas Koperasi dan UKM",
+      "sasaran": "S2",
+      "pagu": "Rp 5 M",
+      "desc": "Implementasi strategi pembangunan daerah jangka menengah terintegrasi."
+    },
+    {
+      "misi": "3",
+      "nama": "Program Pendaftaran Penduduk",
+      "opd": "Dinas Pendidikan, Pemuda dan Olahraga",
+      "sasaran": "S3",
+      "pagu": "Rp 7 M",
+      "desc": "Fokus pada peningkatan tata kelola dan pelayanan masyarakat secara inklusif."
+    },
+    {
+      "misi": "2",
+      "nama": "Program Perangkat  Daerah",
+      "opd": "Dinas Lingkungan Hidup",
+      "sasaran": "S5",
+      "pagu": "Rp 18 M",
+      "desc": "Fokus pada peningkatan tata kelola dan pelayanan masyarakat secara inklusif."
+    },
+    {
+      "misi": "1",
+      "nama": "Program Pengelolaan Keanekaragaman",
+      "opd": "Dinas Sosial, Tenaga Kerja dan Transmigrasi",
+      "sasaran": "S2",
+      "pagu": "Rp 32 M",
+      "desc": "Fokus pada peningkatan tata kelola dan pelayanan masyarakat secara inklusif."
+    },
+    {
+      "misi": "4",
+      "nama": "Program Pemberdayaan Masyarakat",
+      "opd": "Dinas Tata Ruang",
+      "sasaran": "S7",
+      "pagu": "Rp 26 M",
+      "desc": "Mendorong capaian indikator makro pembangunan kota berkelanjutan."
+    },
+    {
+      "misi": "4",
+      "nama": "Program Perizinan Penggunaan",
+      "opd": "Dinas Pendidikan, Pemuda dan Olahraga",
+      "sasaran": "S7",
+      "pagu": "Rp 22 M",
+      "desc": "Fokus pada peningkatan tata kelola dan pelayanan masyarakat secara inklusif."
+    },
+    {
+      "misi": "3",
+      "nama": "Program Pemberdayaan dan Perlindungan",
+      "opd": "Dinas Pekerjaan Umum, Perumahan dan Kawasan Permukiman",
+      "sasaran": "S3",
+      "pagu": "Rp 26 M",
+      "desc": "Implementasi strategi pembangunan daerah jangka menengah terintegrasi."
+    },
+    {
+      "misi": "2",
+      "nama": "Program Perlindungan dan Jaminan",
+      "opd": "Dinas Pariwisata",
+      "sasaran": "S5",
+      "pagu": "Rp 30 M",
+      "desc": "Fokus pada peningkatan tata kelola dan pelayanan masyarakat secara inklusif."
+    },
+    {
+      "misi": "5",
+      "nama": "Program  Penyelenggaraan  Keistimewaan",
+      "opd": "Dinas Kebudayaan (Kundha Kabudayan)",
+      "sasaran": "S7",
+      "pagu": "Rp 38 M",
+      "desc": "Mendorong capaian indikator makro pembangunan kota berkelanjutan."
+    },
+    {
+      "misi": "3",
+      "nama": "Program Penunjang  Urusan",
+      "opd": "Dinas Tata Ruang",
+      "sasaran": "S3",
+      "pagu": "Rp 25 M",
+      "desc": "Fokus pada peningkatan tata kelola dan pelayanan masyarakat secara inklusif."
+    },
+    {
+      "misi": "2",
+      "nama": "Program Pelayanan Penanaman",
+      "opd": "Dinas Koperasi dan UKM",
+      "sasaran": "S5",
+      "pagu": "Rp 5 M",
+      "desc": "Mendorong capaian indikator makro pembangunan kota berkelanjutan."
+    },
+    {
+      "misi": "5",
+      "nama": "Program Perencanaan Tenaga",
+      "opd": "Dinas Pendidikan, Pemuda dan Olahraga",
+      "sasaran": "S7",
+      "pagu": "Rp 35 M",
+      "desc": "Implementasi strategi pembangunan daerah jangka menengah terintegrasi."
+    }
+  ],
+  "anggaran": {
+    "jenis_belanja": [
+      {
+        "nama": "Belanja Operasi",
+        "nilai": 8100000000000,
+        "nilai_str": "8,1 T",
+        "persen": 84.7,
+        "warna": "#2563eb"
+      },
+      {
+        "nama": "Belanja Modal",
+        "nilai": 1010000000000,
+        "nilai_str": "1,01 T",
+        "persen": 10.6,
+        "warna": "#0d9488"
+      },
+      {
+        "nama": "Belanja Tidak Terduga",
+        "nilai": 450000000000,
+        "nilai_str": "450 M",
+        "persen": 4.7,
+        "warna": "#d97706"
+      },
+      {
+        "nama": "Belanja Transfer",
+        "nilai": 6000000000,
+        "nilai_str": "6 M",
+        "persen": 0.06,
+        "warna": "#64748b"
+      }
+    ],
+    "pagu_misi": [
+      {
+        "misi": "Misi 1: Pendidikan & Kesehatan",
+        "nilai": 991000000000,
+        "nilai_str": "Rp 991 M",
+        "persen": 45.3
+      },
+      {
+        "misi": "Misi 2: Infrastruktur & Lingkungan",
+        "nilai": 487000000000,
+        "nilai_str": "Rp 487 M",
+        "persen": 22.3
+      },
+      {
+        "misi": "Misi 4: Tata Kelola Pemerintahan",
+        "nilai": 339000000000,
+        "nilai_str": "Rp 339 M",
+        "persen": 15.5
+      },
+      {
+        "misi": "Misi 3: Ekonomi & Inklusifitas",
+        "nilai": 175000000000,
+        "nilai_str": "Rp 175 M",
+        "persen": 8.0
+      },
+      {
+        "misi": "Misi 5: Keistimewaan DIY",
+        "nilai": 113000000000,
+        "nilai_str": "Rp 113 M",
+        "persen": 5.2
+      }
+    ],
+    "tahunan": [
+      {
+        "tahun": 2025,
+        "pendapatan": 1827000000000,
+        "belanja": 1904000000000,
+        "defisit": -77000000000
+      },
+      {
+        "tahun": 2026,
+        "pendapatan": 1856000000000,
+        "belanja": 1925000000000,
+        "defisit": -68000000000
+      },
+      {
+        "tahun": 2027,
+        "pendapatan": 2049000000000,
+        "belanja": 2109000000000,
+        "defisit": -60000000000
+      },
+      {
+        "tahun": 2028,
+        "pendapatan": 2244000000000,
+        "belanja": 2253000000000,
+        "defisit": -8000000000
+      },
+      {
+        "tahun": 2029,
+        "pendapatan": 2345000000000,
+        "belanja": 2345000000000,
+        "defisit": 0
+      }
+    ]
+  },
+  "indikator_makro": [
+    {
+      "indikator": "Indeks Pembangunan Manusia (IPM)",
+      "satuan": "Poin",
+      "awal": "88.90",
+      "target_2029": "89.15"
+    },
+    {
+      "indikator": "Tingkat Kemiskinan",
+      "satuan": "%",
+      "awal": "6.50",
+      "target_2029": "< 5.00"
+    },
+    {
+      "indikator": "Pertumbuhan Ekonomi",
+      "satuan": "%",
+      "awal": "4.80",
+      "target_2029": "> 6.00"
+    },
+    {
+      "indikator": "Indeks Gini Ratio (Ketimpangan)",
+      "satuan": "Indeks",
+      "awal": "0.410",
+      "target_2029": "0.380"
+    },
+    {
+      "indikator": "Prevalensi Stunting",
+      "satuan": "%",
+      "awal": "10.70",
+      "target_2029": "< 5.00"
+    }
+  ]
+}
